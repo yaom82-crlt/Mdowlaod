@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+dist/
+*.spec
+
+# FFmpeg (trop lourd)
+bin/ffmpeg/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Base de données locale
+*.db

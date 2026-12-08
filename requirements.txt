@@ -1,0 +1,4 @@
+# requirements.txt
+pywebview[ssl]==6.2.1
+yt-dlp==2026.12.6
+pyinstaller==6.22.3
